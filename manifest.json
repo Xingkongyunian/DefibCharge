@@ -1,0 +1,9 @@
+﻿{
+  "name": "DefibCharge",
+  "version_number": "2.3.0",
+  "website_url": "",
+  "description": "充电除颤仪：满电可配次数、复活保留、卡车充电、手持能量条，并支持联机同步电量。",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
